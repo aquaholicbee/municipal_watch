@@ -1,6 +1,6 @@
 # Terrebonne — Access-to-information evidence register
 
-Updated 2026-11-30. Based on borough correspondence received 2026-11-03, 11-20, 11-23, 11-27 and 11-30. Request descriptions are from acknowledgements, not verbatim original submissions. Personal contact details and private email links are omitted. This is an inventory, not a legal opinion. Original attachments are not yet committed; filenames below identify disclosed records, not verified repository paths.
+Updated 2026-11-30. Based on borough correspondence received 2026-11-03, 11-20, 11-23, 11-27 and 11-30. Request descriptions are from acknowledgements, not verbatim original submissions. Personal contact details and private email links are omitted. This is an inventory, not a legal opinion. Original documents are stored separately in Drive; see linked source copies below.
 
 | File | Scope | Status | Response / action |
 |---|---|---|---|
@@ -62,4 +62,19 @@ Nov 3 acknowledgement: Avis de recours.pdf. B2 Nov 27: Avis de recours.pdf plus 
 
 ## Storage status
 
-This Markdown register is public. Original binary files are not yet uploaded to GitHub. Do not interpret listed filenames as hyperlinks or claim withheld records are accessible. The 2023 parking study is stored in Google Drive and linked below; its content has not yet been reviewed. The register will distinguish originals, redacted copies, missing files and withheld documents when storage is established.
+This Markdown register is public; original document copies are stored in Drive. Do not interpret unlinked filenames as repository paths or claim withheld records are accessible. The B2 report is verified in Drive; contents not yet reviewed.
+
+## Linked source copies — Google Drive
+
+Files below are stored in Drive, with individual reader access granted to the intended collaborator. They are not public binary files in GitHub. The B2 report already has anyone-with-link access. The B3 archive is a repackaged set, not the borough's original ZIP. The 2022 technical note has a size discrepancy between the retrieved local copy (1,901,516 bytes) and Drive metadata (1,989,994 bytes); verify byte integrity before citing it as an exact copy. Other file sizes were checked, but full byte equivalence has not been independently verified. Repeated administrative appeal notices are represented by the available copy; not every email-specific copy has been archived separately.
+
+| Request | Source | Drive link |
+|---|---|---|
+| 2026-701 | Repackaged B3 source archive (ten spreadsheets and legal notices) | [Open](https://drive.google.com/file/d/1FHf44ps3pjOmtUfaOP9ICMHXbvulD-uC/view?usp=drivesdk) |
+| 2026-701 | Analyse comptage Terrebonne 2025.pdf | [Open](https://drive.google.com/file/d/1sru8o1eaQrnQ9-oIJeYESRavoMESgQq9/view?usp=drivesdk) |
+| 2026-703 | EXP 2022-10-18 technical note, NOT-LOG454196 | [Open](https://drive.google.com/file/d/1qz_l6l_VxzC_iIZ6xsYV_Lw34oYfjkYf/view?usp=drivesdk) |
+| 2026-703 | Courriel SIM (redacted release) | [Open](https://drive.google.com/file/d/1vCPJNTmDT3VqOn2KfYQhpw-OoRhQjsoI/view?usp=drivesdk) |
+| 2026-703 | Courriel SUM (redacted release) | [Open](https://drive.google.com/file/d/1mKOv5-OQO2lCYurmrByOsdzw2k7oAGzd/view?usp=drivesdk) |
+| 2026-703 | Articles 53, 54, 57, 59 | [Open](https://drive.google.com/file/d/13HS_C_AWl1kKTVha3QXT0xY4No69rTd6/view?usp=drivesdk) |
+| 2026-703 | Articles 37 et 39 | [Open](https://drive.google.com/file/d/1RtBeFHYkKmVnoD7gQmkkquDUx6ZxTnqz/view?usp=drivesdk) |
+| 2026-703 | Avis de recours | [Open](https://drive.google.com/file/d/1FkctiEH6pDbPR8PchNI0LnqnlCFKsiS7/view?usp=drivesdk) |
