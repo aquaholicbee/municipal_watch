@@ -6,13 +6,17 @@ Updated 2026-11-30. Based on borough correspondence received 2026-11-03, 11-20, 
 |---|---|---|---|
 | 2026-700 | Plans, cross-sections, technical reports, safety opinions, design standards | Pending | Acknowledged Nov 3; 10-day extension to Dec 3 |
 | 2026-701 / B3 | Cycling counts Jan 1 2023–Nov 3 2026 | Partial disclosure; clarification | Nov 27 raw counts; Nov 30 additional presentation and confirmation |
-| 2026-702 / B2 | Parking Jan 1 2023–Nov 3 2026 | Document offered via transfer | Nov 27 EXP 2023 mobility study, including parking; borough says no other records; three-day WeTransfer link, retrieval not verified |
+| 2026-702 / B2 | Parking Jan 1 2023–Nov 3 2026 | Disclosed; Drive copy verified | Nov 27 EXP 2023 mobility study, including parking; borough says no other records; [original PDF](https://drive.google.com/file/d/1FVXCPA6qpxlU465-pabnQdNbD6d8kA-T/view?usp=sharing) |
 | 2026-703 / B4 | Professional opinions and safety Jan 1 2023–Nov 3 2026 | Partial disclosure and refusal | Nov 27, see below |
 | 2026-704 / B5 | Protected cycling lane decisions Jan 1–Nov 3 2026 | Pending | No substantive response located |
 | 2026-705 / B6 | Safety record Jan 1 2022–Nov 3 2026 | Referred | Nov 20 borough found no documents; transferred to SPVM under art. 46; police response not verified |
 | 2026-706 / B7 | Costs and contracts Jan 1 2025–Nov 3 2026 | Pending | No substantive response located |
 | 2026-707 / B8 | LCC expansion near Royal Jan 1 2024–Nov 3 2026 | Pending | No substantive response located |
 | 2026-757 | Materials provided to councillors on winter modifications, decision 1266880005 | Pending | Received Nov 20, acknowledged Nov 23; 10-day extension |
+
+## 2026-702 / B2 — original mobility study
+
+[2023-09-01_Rapport_CDN-NDG-RueDeTerrebonne_Étudemobilité_Rapport_Complet_rev.A0_RAP-LOG472914.pdf](https://drive.google.com/file/d/1FVXCPA6qpxlU465-pabnQdNbD6d8kA-T/view?usp=sharing) — 53,077,347 bytes; received via the borough’s November 27 response and saved to Drive November 30. Drive metadata confirms PDF and anyone-with-link reader access. Full contents not yet reviewed; no claim regarding completeness of parking analysis or absence of other records beyond the borough’s statement.
 
 ## 2026-701 / B3 — disclosed files
 
@@ -46,11 +50,11 @@ Article 39 was invoked on the basis of a recommendation in a decision process un
 
 ## Other disclosed notices
 
-Nov 3 acknowledgement: Avis de recours.pdf. B2 Nov 27: Avis de recours.pdf plus EXP 2023 mobility study via temporary transfer, not independently retrieved. B6 Nov 20: Avis de recours.pdf; referral to SPVM. 2026-757 Nov 23: Avis de recours.pdf.
+Nov 3 acknowledgement: Avis de recours.pdf. B2 Nov 27: Avis de recours.pdf plus EXP 2023 mobility study, now verified in Drive (see B2 below). B6 Nov 20: Avis de recours.pdf; referral to SPVM. 2026-757 Nov 23: Avis de recours.pdf.
 
 ## Follow-up priorities
 
-1. Secure EXP 2023 study before transfer expires or request replacement link.
+1. Review the verified EXP 2023 study, including parking data and its relationship to the 2022 baseline.
 2. Obtain 2022 count data and initial traffic study.
 3. Review Nov 30 analysis and document discrepancies between count exports.
 4. Clarify decision status and whether art. 39 remains applicable to June and September studies; evaluate CAI review rights (notice states 30 days; correspondence does not necessarily suspend deadline).
@@ -58,4 +62,4 @@ Nov 3 acknowledgement: Avis de recours.pdf. B2 Nov 27: Avis de recours.pdf plus 
 
 ## Storage status
 
-This Markdown register is public. Original binary files are not yet uploaded to GitHub. Do not interpret listed filenames as hyperlinks or claim withheld records are accessible. The 2023 parking study has not been retrieved. The register will distinguish originals, redacted copies, missing files and withheld documents when storage is established.
+This Markdown register is public. Original binary files are not yet uploaded to GitHub. Do not interpret listed filenames as hyperlinks or claim withheld records are accessible. The 2023 parking study is stored in Google Drive and linked below; its content has not yet been reviewed. The register will distinguish originals, redacted copies, missing files and withheld documents when storage is established.
